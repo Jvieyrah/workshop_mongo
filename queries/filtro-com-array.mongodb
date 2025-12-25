@@ -1,0 +1,8 @@
+use workshop_db;
+
+db.products.find(
+    { 
+      available: true, 
+      tags: { $in: ["running", "bluetooth"] }
+    }
+)

@@ -1,0 +1,15 @@
+use workshop_db;
+
+db.products.find({ "variants.color": "Black" })
+
+// ou
+
+db.products.find(
+    { 
+        variants: {
+            $elemMatch: {
+                color: "Black"
+            }
+        }
+    }
+)
